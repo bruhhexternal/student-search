@@ -1,0 +1,23 @@
+CREATE DATABASE studentdb;
+
+USE studentdb;
+
+CREATE TABLE Student(
+    id INT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT
+);
+
+Insert sample data:
+
+INSERT INTO Student VALUES(101,'Ram',20);
+
+INSERT INTO Student VALUES(102,'Sita',21);
+
+
+
+Project Structure
+StudentSearch/
+│
+├── StudentSearch.java
+└── mysql-connector-j.jar
